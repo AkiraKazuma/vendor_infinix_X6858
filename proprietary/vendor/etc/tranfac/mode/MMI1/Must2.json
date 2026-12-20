@@ -1,0 +1,22 @@
+{
+  "itemConfig": {
+    "LightSensorBackCali": {},
+    "NFC": {
+      "feature": "CONNECT_NFC_BATTERY_COVER_SUPPORT"
+    },
+    "CameraDarkCornerEx": {},
+    "Proximity2Cali": {},
+    "MonoLed": {
+      "feature": "OTHER_LED_BATTERY_COVER_SUPPORT"
+    },
+    "RgbLed": {
+      "feature": "OTHER_LED_BATTERY_COVER_SUPPORT"
+    },
+    "Flicker": {},
+    "BackFlashlightCali": {},
+    "FrontFlashlightCali": {},
+    "PulseOximeter": {},
+    "DualCamera": {},
+    "CameraSat": {}
+  }
+}

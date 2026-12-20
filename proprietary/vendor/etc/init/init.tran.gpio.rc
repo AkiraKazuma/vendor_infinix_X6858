@@ -1,0 +1,3 @@
+on boot
+    chmod 666 /dev/trangpio
+    chown radio radio /dev/trangpio
